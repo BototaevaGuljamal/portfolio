@@ -132,5 +132,7 @@ header a:hover {
 }
 
 @media (max-width: 720px) {
-
+    header, .hero, .projects-grid { flex-direction: column; }
+    header, section { padding: 30px 20px; }
+    .hero { text-align: center; gap: 30px; }
 }
