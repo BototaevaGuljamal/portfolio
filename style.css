@@ -190,5 +190,5 @@ header a:hover {
     .hero, .projects-grid { flex-direction: column; }
     header { padding: 15px 20px; }
     section { padding: 30px 20px; }
-    .hero { text-align: center; gap: 30px; }
+    .hero { text-align: justify; gap: 30px; }
 }
