@@ -4,13 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Менин биринчи сайтым</title>
+    <title data-lang="tema">Менин биринчи сайтым</title>
 </head>
 <body>
     <header>
         <div>
             
             <img src="images/logotip.png" alt="Logotip">
+        </div>
+        
+        <div>
+            <button id="lang-btn">РУС</button>
         </div>
         <nav>
             <!--<span>Bashky bet</span>
@@ -22,11 +26,11 @@
     <main>
         <section class="hero">
             <div>
-                <h1>Tologon</h1>
-                <p>Men bashtalgych web jasoochumun</p>
-                <a href="#About">Men jonundo</a>
-                <a href="#Projects">Dolboor</a>
-                <a href="#Contact">Baylanyshuu</a>
+                <h1 data-lang="name">Тологон</h1>
+                <p data-lang="role">Мен башталгыч веб-сайт жасоочумун</p>
+                <a href="#About" data-lang="btn_about">Мен жөнүндө</a>
+                <a href="#Projects" data-lang="btn_projects">Долбоорлор</a>
+                <a href="#Contact" data-lang="btn_contact">Байланышуу</a>
             </div>
             <div>
                 <img src="images/men.jpg" alt="Menin surotum">
@@ -34,10 +38,10 @@
         </section>
         <section id="About">
             
-            <h2>Men jonundo</h2>
-            <p>Men mugalimmin</p>
-            <p>Kod jazuuga kyzygam</p>
-            <h3>Kondumdorum</h3>
+            <h2 data-lang="about_title">Мен жөнүндө</h2>
+            <p data-lang="about_job">Мен мугалиммин</p>
+            <p data-lang="about_hobby">Код жазууга кызыгам</p>
+            <h3 data-lang="skills_title">Көндүмдөрүм</h3>
             <ul>
                 <li>Git</li>
                 <li>HTML</li>
@@ -45,23 +49,23 @@
             </ul>
         </section>
         <section id="Projects">
-            <h2>Dolboorlorum</h2>
+            <h2 data-lang="projects_title">Долбоорлорум</h2>
             <div class="projects-grid">
                 <div>
-                    <h3>Jeke portfolio</h3>
+                    <h3 data-lang="portfolio">Жеке портфолио</h3>
                 </div>
                 <div>
-                    <h3>Sabaktardyn jadybaly</h3>
+                    <h3 data-lang="jadybal">Сабактардын жадыбалы</h3>
                 </div>
                 <div>
-                    <p>Dolboor 12 jyldyk bilim beruu jonundo</p>
-                    <a href="#">Koruu</a>
+                    <p data-lang="comment">Долбоор 12 жылдык билим берүү жөнүндө</p>
+                    <a href="#" data-lang="ssylka">Көрүү</a>
                 </div>
             </div>
         </section>
         <section id="Contact">
-            <h2>Baylanyshuu</h2>
-            <p>Suroo-talaptarynyz bolso jazynyz</p>
+            <h2 data-lang="baylanysh">Байланышуу</h2>
+            <p data-lang="suroo">Суроо-талаптарыңыз болсо жазыңыз.</p>
             <div>
                 <ul>
                     <li>
@@ -71,10 +75,10 @@
                 </ul>
                <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
                     <input type="hidden" name="access_key" value="e9401b00-ec3c-464f-9b06-b910c340aad0">
-                    <input type="text" name="name" placeholder="Атыңыз" required>
-                    <input type="email" name="email" placeholder="Электрондук почтаңыз" required>
-                    <textarea name="message" rows="4" placeholder="Катыңыз..." required></textarea>
-                    <button type="submit">Жөнөтүү</button>
+                    <input type="text" name="name" data-placeholder="form_name" placeholder="Атыңыз" required>
+                    <input type="email" name="email" data-placeholder="form_email" placeholder="Электрондук почтаңыз" required>
+                    <textarea name="message" rows="4" data-placeholder="form_msg" placeholder="Катыңыз..." required></textarea>
+                    <button type="submit" data-lang="form_btn">Жөнөтүү</button>
                 </form>
 
                 <p id="form-result"></p>
@@ -83,11 +87,11 @@
         </section>
     </main>
     <footer>
-        <p>
-            @2026 Tologon. Bardyk ukuktar korgolgon.
+        <p data-lang="politica">
+            @2026 Тологон. Бардык укуктар корголгон.
         </p>
     </footer>
-    <script>
+<script>
    const form = document.getElementById('form');
    const submitBtn = form.querySelector('button[type="submit"]');
 
@@ -124,6 +128,76 @@
             submitBtn.disabled = false;
         }
     });
+</script>
+<script>
+const translations = {
+    ky: {
+        name: "Тологон",
+        role: "Мен башталгыч веб-жасоочумун",
+        btn_about: "Мен жөнүндө",
+        btn_projects: "Долбоорлор",
+        btn_contact: "Байланышуу",
+        about_title: "Мен жөнүндө",
+        about_job: "Мен мугалиммин",
+        about_hobby: "Код жазууга кызыгам",
+        skills_title: "Көндүмдөрүм",
+        projects_title: "Долбоорлору",
+        portfolio: "Жеке портфоли",
+        jadybal: "Сабактардын жадыбал",
+        comment: "Долбоор 12 жылдык билим берүү",
+        ssylka: "Көрүү",
+        baylanysh: "Байланышуу",
+        suroo: "Суроо-талаптарыңыз болсо жазыңыз",
+        jonotuu: "Жөнөтүү",
+        politica: "@2026 Тологон. Бардык укуктар корголгон",
+        form_name: "Атыңыз", form_email: "Электрондук почтаңыз", form_msg: "Катыңыз...", form_btn: "Жөнөтүү",
+
+
+    },
+    ru: {
+        name: "Тологон",
+        role: "Я начинающий веб-разработчик",
+        btn_about: "Обо мне",
+        btn_projects: "Проекты",
+        btn_contact: "Контакты",
+        about_title: "Обо мне",
+        about_job: "Я учитель",
+        about_hobby: "Увлекаюсь программированием",
+        skills_title: "Мои навыки",
+        projects_title: "Проекты",
+        portfolio: "Личное портфолио",
+        jadybal: "Расписание",
+        comment: "Проект обо образование 12 лет",
+        ssylka: "Посмотрет",
+        baylanysh: "Связь",
+        suroo: "Пожалуйста, пишите, если у вас возникнут вопросы или пожелания.",
+        jonotuu: "Отправить",
+        politica: "@2026 Тологон. Все права защищены",
+        form_name: "Ваше имя", form_email: "Ваш Email", form_msg: "Ваше сообщение...", form_btn: "Отправить",
+    }
+};
+
+let currentLang = 'ky';
+const langBtn = document.getElementById('lang-btn');
+
+langBtn.addEventListener('click', () => {
+    currentLang = currentLang === 'ky' ? 'ru' : 'ky';
+    langBtn.textContent = currentLang === 'ky' ? 'РУС' : 'КЫР';
+
+    document.querySelectorAll('[data-lang]').forEach(element => {
+        const key = element.getAttribute('data-lang');
+        if (translations[currentLang][key]) {
+            element.textContent = translations[currentLang][key];
+        }
+    });
+    document.querySelectorAll('[data-placeholder]').forEach(element => {
+    const key = element.getAttribute('data-placeholder');
+    if (translations[currentLang][key]) {
+        element.placeholder = translations[currentLang][key];
+    }
+    });
+
+});
 </script>
 
 </body>

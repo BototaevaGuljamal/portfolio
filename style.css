@@ -169,6 +169,21 @@ header a:hover {
 #contact-form button:hover {
     background-color: rgb(1, 60, 1);
 }
+#lang-btn {
+    padding: 8px 16px;
+    background-color: rgb(1, 86, 1);
+    color: azure;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#lang-btn:hover {
+    background-color: rgb(1, 60, 1);
+    transform: scale(1.05);
+}
 
 
 @media (max-width: 720px) {
