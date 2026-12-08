@@ -10,7 +10,7 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: rgb(118, 118, 119);
+    background-color: whitesmoke;
     color: black;
     line-height: 1.6;
 }
@@ -48,7 +48,7 @@ header img {
 
 .hero img {
     width: 150px;
-    height: auto;
+    height: 150px;
     object-fit: cover;
     border-radius: 50%;
 }
@@ -56,11 +56,13 @@ header img {
 .hero a {
     display: inline-block;
     margin-top: 20px;
+    margin-right: 10px;
     padding: 12px 25px;
     background-color: aliceblue;
     color: rgb(53, 1, 18);
     text-decoration: none;
     border-radius: 8px;
+    transition: all 0.3s ease;
 }
 
 section {
@@ -96,6 +98,7 @@ h2 {
     padding: 25px;
     border-radius: 10px;
     flex: 1;
+    transition: all 0.3s ease;
 }
 
 #Contact a {
@@ -108,6 +111,7 @@ h2 {
     text-decoration: none;
     border-radius: 6px;
     font-weight: bold;
+    transition: all 0.3s ease;
 }
 
 #Contact ul {
@@ -130,6 +134,42 @@ footer {
 header a:hover {
     text-decoration: underline;
 }
+.projects-grid div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin-top: 25px;
+}
+
+#contact-form input, #contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#contact-form button {
+    padding: 12px 25px;
+    background-color: rgb(1, 86, 1);
+    color: azure;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contact-form button:hover {
+    background-color: rgb(1, 60, 1);
+}
+
 
 @media (max-width: 720px) {
     header, .hero, .projects-grid { flex-direction: column; }
