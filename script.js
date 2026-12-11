@@ -1,1 +1,2 @@
-// script
+
+console.log("Привет, мир!");
